@@ -1,8 +1,9 @@
 # Mesikas Hatorah — Landing Page
 
 Public landing site for **Mesikas Hatorah** / **מסיקות התורה**, the Torah review
-membership program. The internal admin application lives in the separate
-`mesikas` repository.
+membership program. Legal name: **Mesikus Hatorah**, a DBA of **Ohel Faiga
+Inc.** The internal admin application lives in the separate `mesikas`
+repository.
 
 ## Contents
 
@@ -14,11 +15,11 @@ membership program. The internal admin application lives in the separate
 
 ## Development
 
-Pure static HTML/CSS — no build step. Open `index.html` directly, or serve
-locally:
+Pure static HTML/CSS — no build step. Open `index.html` directly, or start the
+development server at <http://localhost:4173>:
 
 ```bash
-npx serve .
+npm start
 ```
 
 ## Deployment

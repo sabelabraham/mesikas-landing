@@ -1,0 +1,9 @@
+{
+  "name": "mesikas-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public landing site for Mesikas Hatorah (Mesikus Hatorah, a DBA of Ohel Faiga Inc.)",
+  "scripts": {
+    "start": "npx serve -l 4173 ."
+  }
+}
