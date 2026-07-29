@@ -1,6 +1,6 @@
 # Mesikas Hatorah — Landing Page
 
-Public landing site for **Mesikas Hatorah** / **מסיקות התורה**, the Torah review
+Public landing site for **Mesikas Hatorah** / **מתיקות התורה**, the Torah review
 membership program. Legal name: **Mesikus Hatorah**, a DBA of **Ohel Faiga
 Inc.** The internal admin application lives in the separate `mesikas`
 repository.
